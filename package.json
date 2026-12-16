@@ -1,0 +1,20 @@
+{
+  "name": "universal-qa-tester",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Claude Code skill: AI manual tester for web portals. Writes test cases, runs them in a visible browser with screenshots, and produces discrepancy reports (HTML, PDF, CSV). Uses no AI API keys.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "setup": "npm install && npx playwright install chromium",
+    "check": "node scripts/check-setup.ts"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "mammoth": "1.9.0",
+    "playwright": "^1.64.0",
+    "unpdf": "^2.2.3"
+  }
+}

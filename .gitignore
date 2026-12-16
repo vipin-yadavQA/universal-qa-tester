@@ -1,0 +1,5 @@
+node_modules/
+qa-runs/
+# Portal files hold passwords: only the template is shared.
+portals/*.env
+!portals/example.env
